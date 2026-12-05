@@ -1,24 +1,24 @@
 {
   "all_run_totals": {
-    "count": 74,
-    "distance": 378490.0,
-    "moving_time": 160799,
-    "elapsed_time": 173963,
-    "elevation_gain": 961.2
+    "count": 75,
+    "distance": 386105.6,
+    "moving_time": 164258,
+    "elapsed_time": 177544,
+    "elevation_gain": 967.0
   },
   "ytd_run_totals": {
-    "count": 62,
-    "distance": 332905,
-    "moving_time": 138255.0,
-    "elapsed_time": 148671.0,
-    "elevation_gain": 775.5
+    "count": 63,
+    "distance": 340520,
+    "moving_time": 141714.0,
+    "elapsed_time": 152252.0,
+    "elevation_gain": 781.3
   },
   "recent_run_totals": {
     "count": 6,
-    "distance": 60090.399999999994,
-    "moving_time": 26316,
-    "elapsed_time": 27032,
-    "elevation_gain": 140.5,
+    "distance": 51967.7,
+    "moving_time": 22723,
+    "elapsed_time": 23242,
+    "elevation_gain": 112.89999999999999,
     "achievement_count": 0
   }
 }
