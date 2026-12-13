@@ -1,17 +1,17 @@
 {
   "all_run_totals": {
-    "count": 78,
-    "distance": 400186.3,
-    "moving_time": 169994,
-    "elapsed_time": 183531,
-    "elevation_gain": 983.0000000000001
+    "count": 79,
+    "distance": 410247.8,
+    "moving_time": 173844,
+    "elapsed_time": 187755,
+    "elevation_gain": 1040.5
   },
   "ytd_run_totals": {
-    "count": 66,
-    "distance": 354601,
-    "moving_time": 147450.0,
-    "elapsed_time": 158239.0,
-    "elevation_gain": 797.3
+    "count": 67,
+    "distance": 364663,
+    "moving_time": 151300.0,
+    "elapsed_time": 162463.0,
+    "elevation_gain": 854.8000000000001
   },
   "recent_run_totals": {
     "count": 7,
